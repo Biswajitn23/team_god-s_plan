@@ -28,7 +28,7 @@ The farmer-facing application enables collection registration, batch creation, Q
 
 **Ayu-Setu Supply Chain Portal**
 
-👉 **https://web-lemon-psi-69.vercel.app/**
+👉 **https://ayusetu.vercel.app/**
 
 The supply-chain portal provides role-based interfaces for Farmers, Aggregators, Distributors, Processors, and Manufacturers, along with public verification.
 
